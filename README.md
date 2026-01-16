@@ -1,0 +1,1 @@
+I containerized a Go backend and Node.js frontend using Dockerfiles, orchestrated them with Docker Compose, exposed services via port mapping, and enabled frontend-to-backend communication using Docker’s internal service discovery.
